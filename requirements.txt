@@ -1,0 +1,10 @@
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+matplotlib>=3.9
+seaborn>=0.13
+openpyxl>=3.1
+joblib>=1.4
+flask>=3.0
+flask-cors>=4.0
+pytest>=8.0

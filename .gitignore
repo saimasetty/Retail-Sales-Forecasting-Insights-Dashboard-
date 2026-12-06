@@ -1,0 +1,29 @@
+# Virtual environments & Node dependencies
+.venv/
+venv/
+node_modules/
+
+# Environment variables & secrets
+.env
+*.env
+
+# Python & build caches
+__pycache__/
+.pytest_cache/
+*.pyc
+dist/
+build/
+
+# Large datasets, SQLite databases, model binaries & generated outputs
+*.db
+*.sqlite3
+*.csv
+*.parquet
+*.joblib
+*.pkl
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+outputs/*
+!outputs/.gitkeep
